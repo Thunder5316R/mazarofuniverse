@@ -1,0 +1,7 @@
+[
+  { "id": "nabawi", "name": "মসজিদে নববী", "location": "মদিনা, সৌদি আরব", "text": "", "image": "assets/img/madina.webp" },
+  { "id": "haram", "name": "মসজিদুল হারাম", "location": "মক্কা, সৌদি আরব", "text": "", "image": "assets/img/makkah.webp" },
+  { "id": "aqsa", "name": "বায়তুল মুকাদ্দাস", "location": "জেরুজালেম", "text": "", "image": "assets/img/aqsa.webp" },
+  { "id": "karbala", "name": "ইমাম হোসাইন (রা.)-এর মাজার", "location": "কারবালা, ইরাক", "text": "", "image": "assets/img/karbala.webp" },
+  { "id": "ajmer", "name": "আজমির শরীফ", "location": "রাজস্থান, ভারত", "text": "", "image": "assets/img/ajmer.webp" }
+]
