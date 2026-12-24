@@ -1,4 +1,4 @@
-/* Mazar of the World: content manager.
+/* Mazar of the Universes: content manager.
    Reads and writes the JSON files in /data through the GitHub REST API, so every
    change becomes a commit in the repository. The access token is typed by the
    admin and kept only in this browser. Never put a token in the code. */

@@ -1,4 +1,4 @@
-/* Mazar of the World: public site.
+/* Mazar of the Universes: public site.
    Every page is a small HTML shell. This script draws the header, the footer
    and the page content from the JSON files in /data. All text from the data
    files is inserted as plain text, never as HTML. */

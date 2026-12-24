@@ -1,4 +1,4 @@
-# Mazar of the World: website
+# Mazar of the Universes: website
 
 A static website (plain HTML, CSS and JavaScript) made for GitHub Pages.
 There is no build step and no server code.
